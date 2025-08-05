@@ -1,0 +1,15 @@
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\bin\Debug\net9.0\inheritance.exe
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\bin\Debug\net9.0\inheritance.deps.json
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\bin\Debug\net9.0\inheritance.runtimeconfig.json
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\bin\Debug\net9.0\inheritance.dll
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\bin\Debug\net9.0\inheritance.pdb
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\inheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\inheritance.AssemblyInfoInputs.cache
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\inheritance.AssemblyInfo.cs
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\inheritance.csproj.CoreCompileInputs.cache
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\inheritance.sourcelink.json
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\inheritance.dll
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\refint\inheritance.dll
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\inheritance.pdb
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\inheritance.genruntimeconfig.cache
+C:\Users\EBENEZER TABI\Desktop\dcit318-assignment2-11353228\inheritance\obj\Debug\net9.0\ref\inheritance.dll
